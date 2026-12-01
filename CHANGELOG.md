@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+- Agents use one `models:` list instead of `model:` and `model-policies:`. Needs Mars 0.42.0 and Meridian 0.30.0.
+- If your config sets `model = "x"` for an agent, the package's default is no longer kept as a backup after `x`; write `models = ["x", "..."]` to keep it.
+- `/prompt-principles`: judge deletions against the weakest model in the agent's `models` list.
+
 ## [0.7.1] - 2026-11-21
 
 ### Fixed
@@ -15,6 +20,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 - `/prompt-review`: `scripts/lint_prompts.py` static linter for orphan/broken resources, 1-level-deep progressive disclosure, Codex description budget, bare `@` mentions, uninvocable `available` skills, emphasis inflation, and line budgets.
 
 ### Changed
+- If your config sets `model = "x"` for an agent, the package's default is no longer kept as a backup after `x`; write `models = ["x", "..."]` to keep it.
 - `/prompt-principles`: reconcile single-agent skill extraction between `resources/agent-level.md` and `resources/skill-level.md` (extract when shared or targeting skills-only plugins; otherwise keep in the body); calibrate `Place What Matters First`, multi-model deletion testing in `Every Line Must Change Behavior`, and routing-trigger conditions in `State Instructions Flat`.
 - `prompt-dev`, `prompt-reviewer`, `/prompt-review`, `/prompt-principles`: point directly to `meridian skills prompt-authoring__meridian` when checking format/runtime mechanics instead of routing through `/agent-artifacts` and `/skill-artifacts`.
 
@@ -52,6 +58,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 ## [0.6.4] - 2026-11-10
 
 ### Changed
+- If your config sets `model = "x"` for an agent, the package's default is no longer kept as a backup after `x`; write `models = ["x", "..."]` to keep it.
 - `/prompt-principles`: written for strong models that follow text as written. Name what to avoid exactly; give absolute rules their scope and reason; name the actions an approval rule covers; say who owns the work; ask for subagents only where the work needs them. Shorter overall.
 - `prompt-dev`: the usual fix is a deletion. It reads the final diff itself and has one `@prompt-reviewer` review changes to roles, routing, permissions or multi-agent flow, then judges each finding.
 - `web-prompt-researcher` starts from the vendor's prompting guide for the model in question.
@@ -209,6 +216,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 ## [0.4.0] - 2026-07-09
 
 ### Added
+- If your config sets `model = "x"` for an agent, the package's default is no longer kept as a backup after `x`; write `models = ["x", "..."]` to keep it.
 - `/prompt-principles`: new "Keep the Core Harness-Agnostic" section — load-bearing prompts state intent; environment mechanics live in the harness system prompt or the tool's `-h`; `@agent` references and `--skills` attachment count as composition intent; contain unavoidable mechanics in one skill.
 
 ### Changed

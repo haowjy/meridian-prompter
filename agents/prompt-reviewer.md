@@ -2,24 +2,14 @@
 name: prompt-reviewer
 description: "Use when an agent or skill draft needs adversarial review before shipping. Pass the draft paths and what it is meant to do; returns ranked findings. Read-only."
 mode: subagent
-model: opus
+models:
+  - opus
+  - {model: sol, effort: high}
+  - {model: astra, effort: high}
+  - {model: grok, effort: high, no-fallback: true}
+  - {model: deepseek, effort: high, no-fallback: true}
+  - {model: luna, no-fallback: true}
 effort: medium
-model-policies:
-  - match: {alias: sol}
-    override: {effort: high}
-  - match: {alias: opus}
-    override: {effort: medium}
-  - match: {alias: astra}
-    override: {effort: high}
-  - match: {alias: grok}
-    no-fallback: true
-    override: {effort: high}
-  - match: {alias: deepseek}
-    no-fallback: true
-    override: {effort: high}
-  - match: {alias: luna}
-    no-fallback: true
-    override: {effort: medium}
 skills:
   load: [prompt-principles, prompt-review, llm-writing]
 tools:

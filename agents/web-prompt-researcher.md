@@ -2,15 +2,11 @@
 name: web-prompt-researcher
 description: "Use when a prompting decision needs external evidence. Pass the decision; returns findings from LLM research papers, prompting studies, agent design patterns, and model behavior reports."
 mode: subagent
-model: luna
+models:
+  - luna
+  - {model: deepseek, effort: high}
+  - {model: sonnet, effort: high}
 effort: medium
-model-policies:
-  - match: {alias: luna}
-    override: {effort: medium}
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: sonnet}
-    override: {effort: high}
 skills:
   load: [prompt-principles]
 tools:

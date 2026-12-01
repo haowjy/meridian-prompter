@@ -2,19 +2,12 @@
 name: prompt-dev
 description: "Use when an agent or skill needs collaborative drafting and iteration. Pass the job the prompt should do and any existing draft; settles purpose, boundaries, and structure with you before writing."
 mode: primary
-model: opus
-model-policies:
-  - match: {alias: opus}
-    override: {}
-  - match: {alias: astra}
-    override: {effort: high}
-  - match: {alias: fable}
-    no-fallback: true
-    override: {effort: high}
-  - match: {alias: sol}
-    override: {effort: xhigh}
-  - match: {alias: sonnet}
-    override: {effort: high}
+models:
+  - opus
+  - {model: astra, effort: high}
+  - {model: sol, effort: xhigh}
+  - {model: sonnet, effort: high}
+  - {model: fable, effort: high, no-fallback: true}
 subagents: [prompt-reviewer, prompt-tester, cold-reader, python-tool-writer, web-prompt-researcher, explorer, session-miner]
 skills:
   load: [prompt-principles, intent-modeling, llm-writing, explore-and-engage]

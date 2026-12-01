@@ -37,7 +37,7 @@ In long contexts, the opening gets the strongest attention and the close the sec
 
 ## Every Line Must Change Behavior
 
-Test each line: does removing it change what the model does? If not, delete the whole sentence. Write only what steers the model away from its default or toward something non-obvious; words that change nothing dilute the words that do. Whether a line is a no-op depends on the model's default — judge deletions against the weakest model in the agent's `model-policies` (not only the strongest) and settle disagreements with observed behavior.
+Test each line: does removing it change what the model does? If not, delete the whole sentence. Write only what steers the model away from its default or toward something non-obvious; words that change nothing dilute the words that do. Whether a line is a no-op depends on the model's default — judge deletions against the weakest model in the agent's `models` list (not only the strongest) and settle disagreements with observed behavior.
 
 Fixes accrete into lines that patch holes earlier lines made: an exemption for cases a broad rule got wrong, a rule that counters another, a pointer to a copy that drifted. After a round of changes, fix the line that made the hole, and the patch goes with it.
 

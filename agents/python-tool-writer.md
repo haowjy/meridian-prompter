@@ -5,17 +5,12 @@ description: >
   Prefer a tool over a bespoke agent when reproducibility matters. Pass inputs,
   required outputs, constraints, and representative verification cases.
 mode: subagent
-model: luna
+models:
+  - luna
+  - {model: deepseek, effort: high}
+  - {model: sonnet, effort: high}
+  - sol
 effort: medium
-model-policies:
-  - match: {alias: luna}
-    override: {effort: medium}
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: sonnet}
-    override: {effort: high}
-  - match: {alias: sol}
-    override: {effort: medium}
 tools:
   bash: allow
   write: allow

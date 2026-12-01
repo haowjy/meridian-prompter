@@ -5,19 +5,13 @@ description: >
   paths, the uncertainty to settle, and the approved test scope; returns
   per-case results with transcript evidence.
 mode: subagent
-model: luna
+models:
+  - luna
+  - {model: deepseek, effort: high}
+  - {model: sonnet, effort: high}
+  - {model: sol, effort: medium}
+  - {model: opus, effort: high}
 effort: xhigh
-model-policies:
-  - match: {alias: luna}
-    override: {effort: xhigh}
-  - match: {alias: deepseek}
-    override: {effort: high}
-  - match: {alias: sonnet}
-    override: {effort: high}
-  - match: {alias: sol}
-    override: {effort: medium}
-  - match: {alias: opus}
-    override: {effort: high}
 skills:
   load: [prompt-principles]
 tools:
