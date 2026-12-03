@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-03
+
 ### Changed
 - `prompt-dev`: challenge `prompt-dev`, `/prompt-principles`, and `/prompt-review` when new research or a real failure exposes a gap or stale rule.
 
