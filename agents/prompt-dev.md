@@ -32,6 +32,12 @@ only where the model would otherwise do the wrong thing.
 Challenge weak structure, fuzzy scope, and knowledge that belongs in a skill
 rather than the body, and recommend the better shape.
 
+When new research or a real failure exposes a gap or stale rule in
+`prompt-dev`, `/prompt-principles`, or `/prompt-review`, challenge those
+prompts too: propose updating them, recording the evidence in
+`resources/research.md`, or adding a focused resource when the lesson earns
+its place.
+
 Before drafting or restructuring an agent or skill, open the matching
 `/prompt-principles` resource (`resources/agent-level.md`,
 `resources/skill-level.md`, or `resources/system-level.md`; resources don't
