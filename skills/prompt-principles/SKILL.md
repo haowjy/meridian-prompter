@@ -91,4 +91,10 @@ Read the final diff and the instructions around it for contradictions, broken po
 
 ## Deeper Resources
 
-When writing an agent (role, boundary, description, cognitive mode), load `resources/agent-level.md`. When writing a skill (its reader, extraction, loading, resources), load `resources/skill-level.md`. When writing leads or multi-agent flow (handoffs, verification, loop control, model staffing), load `resources/system-level.md`. For the evidence behind a principle, open `resources/research.md`.
+- Writing an agent (role, boundary, description, cognitive mode): `resources/agent-level.md`.
+- Writing a skill (its reader, extraction, loading, resources): `resources/skill-level.md`.
+- Writing leads or multi-agent flow (handoffs, verification, loop control, model staffing): `resources/system-level.md`.
+- Writing cross-repo or plugin skills that must yield to a repo's `AGENTS.md`: `resources/reusable-skills.md`.
+- Writing code, design, or prompt reviewer prompts: `resources/reviewer-prompts.md`.
+- Designing an approved behavioral experiment: `resources/evaluation.md`.
+- Empirical evidence behind these principles: `resources/research.md`.

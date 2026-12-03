@@ -12,7 +12,7 @@ Move something into a skill when multiple agents need the same knowledge or meth
 
 Each way a skill reaches an agent spends a different budget:
 
-- **Always loaded** costs context on every turn of every run. Reserve it for what the agent needs every run.
+- **Always loaded** costs context on every turn of every run. Reserve it for what the agent needs every run, and keep an agent's always-loaded pool small: past 3–4 skills, attention splits and completion drops.
 - **Self-loaded on demand** costs one description line on every turn, and that line's wording decides whether the agent ever loads it.
 - **Attached by a caller** costs nothing until a caller that knows the work needs it attaches it.
 - **Invoked only by a human** costs no context and spends the human's memory instead: they have to know it exists.

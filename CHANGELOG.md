@@ -4,6 +4,14 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Added
+- `/prompt-principles`: `resources/reusable-skills.md` (cross-repo/plugin skills yielding to `AGENTS.md`, separating maturity postures from universal craft, content-based triggers for depth resources) and `resources/reviewer-prompts.md` (concrete search vs. project-grounded severity, avoiding the find-bugs quota trap).
+
+### Changed
+- `/prompt-principles`: trigger-indexed `Deeper Resources` list; `resources/skill-level.md` notes the 3–4 always-loaded skill threshold; `resources/research.md` adds Gloaguen et al. (2026) and SkillsBench's 4+ / exhaustive-skill findings.
+- `/prompt-review`: check reusable skills (`type: principle` and resources) for rules that override a target repo's `AGENTS.md`, and flag bloated always-loaded `skills.load` lists.
+- `prompt-dev`: include `resources/system-level.md` alongside `agent-level.md` and `skill-level.md`.
+
 ## [0.8.0] - 2026-12-01
 
 ### Changed
