@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-03
+
 ### Added
 - `/prompt-principles`: `resources/reusable-skills.md` (cross-repo/plugin skills yielding to `AGENTS.md`, separating maturity postures from universal craft, content-based triggers for depth resources) and `resources/reviewer-prompts.md` (concrete search vs. project-grounded severity, avoiding the find-bugs quota trap).
 
