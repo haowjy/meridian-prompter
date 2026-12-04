@@ -4,7 +4,9 @@ description: "Use when a prompting decision needs external evidence. Pass the de
 mode: subagent
 models:
   - luna
+  - terra
   - {model: deepseek, effort: high}
+  - {model: hydrogen, effort: high}
   - {model: sonnet, effort: high}
 effort: medium
 skills:

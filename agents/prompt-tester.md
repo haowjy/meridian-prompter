@@ -7,7 +7,9 @@ description: >
 mode: subagent
 models:
   - luna
+  - {model: terra, effort: high}
   - {model: deepseek, effort: high}
+  - {model: hydrogen, effort: high}
   - {model: sonnet, effort: high}
   - {model: sol, effort: medium}
   - {model: opus, effort: high}

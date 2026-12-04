@@ -4,6 +4,7 @@ description: "Use when an agent or skill needs collaborative drafting and iterat
 mode: primary
 models:
   - opus
+  - neon
   - {model: astra, effort: high}
   - {model: sol, effort: xhigh}
   - {model: sonnet, effort: high}

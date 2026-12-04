@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+- `prompt-dev`, `prompt-reviewer`: add `neon` after `opus` (`prompt-reviewer` carries `when:` guidance for `neon`).
+- `prompt-tester`, `python-tool-writer`, `web-prompt-researcher`: add `hydrogen` before `sonnet`; add `terra` after `luna` on `prompt-tester` and `web-prompt-researcher`.
+
 ## [0.9.1] - 2026-12-03
 
 ### Changed

@@ -4,6 +4,7 @@ description: "Use when an agent or skill draft needs adversarial review before s
 mode: subagent
 models:
   - opus
+  - {model: neon, when: "Cutting bloat, tightening model-facing copy, and judging how a prompt steers in practice"}
   - {model: sol, effort: high}
   - {model: astra, effort: high}
   - {model: grok, effort: high, no-fallback: true}
