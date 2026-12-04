@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.9.3] - 2026-12-04
+
 ### Changed
 - `/prompt-principles`: tighten `SKILL.md` (~9.3 KB → ~4.7 KB) to cut per-run token overhead while keeping every principle, exception, and resource trigger intact.
 - Bump `meridian-base` dependency to `>=0.25.0, <0.26.0`.
