@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.9.4] - 2026-12-05
+
 ### Changed
 - `prompt-reviewer`: drop the per-agent `when` note on `neon`; the model's own description in `meridian-base` says when to pick it.
 
