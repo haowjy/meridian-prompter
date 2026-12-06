@@ -10,6 +10,7 @@ models:
   - {model: grok, effort: high, no-fallback: true}
   - {model: deepseek, effort: high, no-fallback: true}
   - {model: luna, no-fallback: true}
+cross-family: lab
 effort: medium
 skills:
   load: [prompt-principles, prompt-review, llm-writing]

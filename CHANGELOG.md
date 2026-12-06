@@ -3,6 +3,7 @@
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+- prompt-reviewer: `cross-family: lab`. Spawned from a session on an Anthropic model, it runs on its first backup from another lab (neon). Needs Mars 0.46.0 and a Meridian that passes the spawner's model; older versions ignore the key and run the default.
 
 ## [0.9.4] - 2026-12-05
 
