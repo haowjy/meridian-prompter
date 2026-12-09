@@ -3,6 +3,8 @@
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+
+## [0.9.6] - 2026-12-09
 - Requires meridian-base 0.26.
 
 ## [0.9.5] - 2026-12-06
