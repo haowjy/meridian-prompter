@@ -7,8 +7,6 @@ principles is in `skills/prompt-principles/resources/research.md`.
 
 ## Watching
 
-- `cross-family: lab` on prompt-reviewer: spawned by an Opus lead it should run on neon. Check the model on the first real spawn row after Meridian 0.35.0 ships.
-
 - **Reusable skills and reviewer prompts (`/prompt-principles`, `/prompt-review`,
   `prompt-dev`).** On the next prompt-dev and prompt-reviewer runs editing
   cross-repo skills or reviewer prompts: `prompt-dev` opens
