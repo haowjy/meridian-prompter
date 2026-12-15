@@ -8,6 +8,7 @@ models:
   - {model: deepseek, effort: high}
   - {model: hydrogen, effort: high}
   - {model: sonnet, effort: high}
+  - grok
 effort: medium
 skills:
   load: [prompt-principles]

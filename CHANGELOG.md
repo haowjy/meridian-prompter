@@ -4,6 +4,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- `web-prompt-researcher`: `grok` added as a backup.
+- Requires meridian-base 0.27 (`argon` aliases removed, `glm` pinned to GLM 5.3).
+
 ## [0.9.6] - 2026-12-09
 - Requires meridian-base 0.26.
 
