@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.9.8] - 2026-12-16
+
 - Requires meridian-base 0.28: its model descriptions say what each model is like, with no briefing guides, and `muse-contributor` is gone.
 
 ## [0.9.7] - 2026-12-15
