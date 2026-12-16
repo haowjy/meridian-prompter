@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.9.9] - 2026-12-16
+
 - `/prompt-principles`: new `resources/model-fit.md` for auditing rules written for an older model (pressure language, reasoning scaffolds, verification rituals, comparison by default, mandated delegation, choreography, fossils), with what to keep. The core principles now say to leave how to think and how often to check to the model, to require a spawn only for independent review or a capability the caller lacks, that hedges on requirements read as permission, that context only the author knows is kept, and that agents follow a stale instruction file over the code.
 - `resources/research.md`: evidence from late 2026 (context-file ablations, stale instruction files, prompt-induced reasoning waste, specialist verifiers, ReasonIF, Anthropic's harness and prompt audits) and a section on where to search for newer evidence, X included.
 - `prompt-dev` has `web-prompt-researcher` research any claim about model behavior that `research.md` doesn't settle, including a model it doesn't cover yet, and audits standing rules after a model change. `web-prompt-researcher` searches before answering, covers every kind of source, and weighs a claim by its evidence rather than its author, vendors included; `/prompt-review` hunts for rules written for older models.
