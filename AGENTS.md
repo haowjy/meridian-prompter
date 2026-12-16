@@ -14,3 +14,13 @@ principles is in `skills/prompt-principles/resources/research.md`.
   `resources/system-level.md` when their triggers fire; `prompt-reviewer` catches
   rules in reusable skills (especially `type: principle`) that would override a
   repo's `AGENTS.md` and flags bloated `skills.load` lists on agent profiles.
+- **Model fit and research (`resources/model-fit.md`, `web-prompt-researcher`).** On the
+  next `prompt-dev` run that changes an agent's models, and the next `prompt-reviewer`
+  pass:
+  - `prompt-dev` sends behavior claims that `research.md` doesn't settle to
+    `web-prompt-researcher`, and doesn't send ones it does settle;
+  - the researcher searches past the vendor's own guide and labels claims that rest on
+    one vendor or one person;
+  - the reviewer flags dated patterns, but not alignment reviews where work narrows,
+    required independent review, or comparing real alternatives (`/architecture`,
+    `design-lead`).

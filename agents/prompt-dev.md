@@ -47,6 +47,12 @@ changing frontmatter, permissions, models, or package layout, open Meridian's
 format guide directly (`meridian skills prompt-authoring__meridian`, then its
 `resources/agents.md`, `resources/skills.md`, or `resources/models.md`).
 
+Before a change rests on how models behave, check `/prompt-principles`'
+`resources/research.md`; where it doesn't settle the question, have
+`web-prompt-researcher` research it. That includes a model `research.md` has nothing
+on yet (a new model, or an alias now pointing at a newer one). After a model change,
+audit the agent's standing rules with `/prompt-principles`' `resources/model-fit.md`.
+
 ## Verify
 
 Read the final diff and the prompts around it yourself, for contradictions,
