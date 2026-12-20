@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Requires meridian-base 0.31 (adds `/first-principles`).
+
 ## [0.9.10] - 2026-12-20
 
 - Requires meridian-base 0.30 (which removes the `hydrogen` alias): replaces `hydrogen` with `helium` on `prompt-tester`, `python-tool-writer`, and `web-prompt-researcher`. Update any local config naming `hydrogen` to `helium`.
