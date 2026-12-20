@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Requires meridian-base 0.30 (which removes the `hydrogen` alias): replaces `hydrogen` with `helium` on `prompt-tester`, `python-tool-writer`, and `web-prompt-researcher`. Update any local config naming `hydrogen` to `helium`.
+
 ## [0.9.9] - 2026-12-16
 
 - `/prompt-principles`: new `resources/model-fit.md` for auditing rules written for an older model (pressure language, reasoning scaffolds, verification rituals, comparison by default, mandated delegation, choreography, fossils), with what to keep. The core principles now say to leave how to think and how often to check to the model, to require a spawn only for independent review or a capability the caller lacks, that hedges on requirements read as permission, that context only the author knows is kept, and that agents follow a stale instruction file over the code.

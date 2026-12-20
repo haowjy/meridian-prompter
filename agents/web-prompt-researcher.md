@@ -6,7 +6,7 @@ models:
   - luna
   - terra
   - {model: deepseek, effort: high}
-  - {model: hydrogen, effort: high}
+  - {model: helium, effort: high}
   - {model: sonnet, effort: high}
   - grok
 effort: medium
