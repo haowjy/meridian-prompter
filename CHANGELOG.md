@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.9.11] - 2026-12-20
+
 - Requires meridian-base 0.31 (adds `/first-principles`).
 
 ## [0.9.10] - 2026-12-20
