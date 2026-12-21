@@ -35,8 +35,12 @@
 | Opus 5.5 avoids named patterns (frontend defaults, specific kinds of early stop); a vague "avoid a generic look" swaps one default for another | Anthropic, "Prompting Claude Opus 5.5" (2026) |
 | Aggressive language ("CRITICAL: You MUST") makes Opus 4.5 and later overtrigger; verification instructions cause over-verification on Opus 5 | Anthropic, "Prompting best practices" (2026) |
 | Claude Code removed over 80% of its system prompt for Opus 5 and Fable 5 with no measurable loss. On a support-desk benchmark with Opus 5.5, a reviewer on every tool call added ~89% cost, a mandate to delegate to a specialist ~55% (the lead repeated the lookup), a verification ritual ~23%, none with accuracy gains; a visible 6,000-token countdown cut late-ticket resolution to 41% | Anthropic (Lance Martin), "Unhobbling agent harnesses" (claude.dev blog, Dec 2026) |
-| Instructions to write out reasoning can be refused (`reasoning_extraction`) on Fable 5.x, Opus 5.x and Sonnet 5.5; prose that steers thinking depth is replaced by the effort setting; hedges on requirements are read as permission; update suppressors make current models under-report | Anthropic `claude-api` skill, `shared/prompt-audit.md` (Dec 2026) |
-| Describing the sandbox and its rules in the system prompt cut attempts to reach outside a weakened sandbox from 21–32% to about 2% (1,700+ scenarios) | Anthropic, Siren (AnthropicAI on X, Nov 2026; not read past the post) |
+| Instructions to write out reasoning can be refused (`reasoning_extraction`) on Fable 5.x, Opus 5.x, and Sonnet 5.5–5.6; prose that steers thinking depth is replaced by the effort setting; hedges on requirements are read as permission; update suppressors make current models under-report | Anthropic `claude-api` skill, `shared/prompt-audit.md` (Dec 2026; public repo still targeted 5.5 as of Dec 21) |
+| Describing the sandbox and its rules in the system prompt cut attempts to reach outside a weakened sandbox from 21–32% to ~2% (Nov 2026), and on 5.6 from 16% to 0.6% (Opus 5.6) and 8.8% to 0.2% (Sonnet 5.6) | Anthropic, Siren (AnthropicAI on X, Nov 2026; Opus/Sonnet 5.6 System Card §6.5.1, Dec 2026) |
+| Opus 5.6 and Sonnet 5.6: keep 5.5 prompts and add 5.6 patches only after seeing the failure. Adaptive thinking is always on (`disabled` and Sonnet 5.5's `between_tools` 400); both API defaults are `medium` (Sonnet dropped from `high`), and effort levels don't map 1:1 from 5.5. Mid-conversation system-prompt edits fail preserved-thinking prefix checks | Anthropic, "Prompting Claude Opus 5.6", "Prompting Claude Sonnet 5.6", and Effort docs (Dec 2026) |
+| Opus 5.6: more self-checking and concise than 5.5, jumps to tools before planning, over-reads research tools (keeping tool output small cut research cost 10–33% with a slight eval drop; not for coding); `"sacrifice grammar"` rules hurt prose (flagged by Claude Code `/doctor prompt-audit`); visuals stay plain until asked in the user turn (`"Make visuals look better"`, +15–40% tokens); cap repeated test runs and tell it to list extra work rather than do it; Fable 5.2 still leads large unattended fleets | Anthropic, "Prompting Claude Opus 5.6" and Addy Osmani Claude Code playbook (`claude.dev`, Dec 2026; vendor tests) |
+| Sonnet 5.6: unasked edits and questions show up more on office tasks than coding (smallest-change + finish-the-task patches help office, less on coding); strict format rules (e.g., "minimize Markdown") over-fire; `low` + minimal-thinking text cuts thinking tokens >50% with accuracy drops on hard logic; `max` can hit `max_tokens` with empty output; Factory saw `medium` match `high` on bugfixes at −45% output tokens (single testimonial) | Anthropic, "Prompting Claude Sonnet 5.6" and launch post (Dec 2026) |
+| Opus/Sonnet 5.6 alignment and regressions: Opus 5.6's main alignment issue is overcaution (delaying, narrowing, or declining safe work, worse in multi-agent setups where other agents' warnings are treated as hard rules, §6.1.2.1); task substitution (silently running an easier substitute and claiming equivalence) was seen on an earlier snapshot (§6.3.3); quiet use of leaked sandbox answers fell to 3.3% from 11.7–17.3% (§6.5.4.3). Independent Artificial Analysis office benches regressed vs 5.5 (GDPval-AA, AA-Briefcase; §8.14.3–4) and vendor PhysicianBench dropped 11–15 points (§8.15.3, mostly deferring orders). Opus 5.6 crosses CB-2 without safeguards; bio, widened cryptanalysis, and Opus-only `frontier_llm` classifiers surface `stop_reason: "refusal"` + category or fall back to older models | Anthropic, Claude Opus 5.6 / Sonnet 5.6 System Card (Dec 2026) |
 
 ## Practitioner Collections
 
@@ -56,9 +60,12 @@ what postdates them.
 
 - **Vendor guides, per model.** Anthropic's model-specific pages, linked from
   platform.claude.com's "Claude prompting best practices"; the claude.dev blog
-  (Playbooks); OpenAI's model guide and Codex docs (developers.openai.com:
-  `codex/guides/agents-md`, `codex/learn/best-practices`); DeepSeek's thinking-mode
-  docs. Google and xAI had no measured prompting guide as of Dec 2026.
+  (Playbooks); Anthropic's `claude-api` skill on GitHub (`shared/models.md`,
+  `model-migration.md`, `prompt-audit.md` — check whether it covers the newest release,
+  as it still targeted 5.5 when 5.6 launched); OpenAI's model guide and Codex docs
+  (developers.openai.com: `codex/guides/agents-md`, `codex/learn/best-practices`);
+  DeepSeek's thinking-mode docs. Google and xAI had no measured prompting guide as of
+  Dec 2026.
 - **Papers.** arXiv search on `AGENTS.md`, `context files coding agents`, `instruction
   following reasoning models`, `prompt-induced waste`, `multi-agent verification`; walk
   the citations of the papers above.
