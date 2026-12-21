@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.10.1] - 2026-12-21
+
 - Untracked generated `.agy/` directory and added it to `.gitignore`.
 
 ## [0.10.0] - 2026-12-21
