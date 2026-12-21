@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Untracked generated `.agy/` directory and added it to `.gitignore`.
+
 ## [0.10.0] - 2026-12-21
 
 - Requires meridian-base 0.32 (removes `kb-maintainer`; `kb-lead` now handles tree restructuring).
