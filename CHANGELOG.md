@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.10.3] - 2026-12-21
+
 - `/prompt-principles`: recorded Claude Opus 5.6 and Sonnet 5.6 prompting, effort, alignment, and regression evidence in `resources/research.md` (and updated Siren with System Card §6.5.1); updated `resources/model-fit.md` to cover Sonnet 5.6 always-on thinking (`between_tools` fossil), anti-style/format rules that backfire ("sacrifice grammar", "minimize Markdown"), over-checking, and multi-agent overcaution.
 
 ## [0.10.2] - 2026-12-21
