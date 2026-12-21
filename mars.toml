@@ -8,7 +8,7 @@ schema = 1
 
 [dependencies.meridian-base]
 url = "https://github.com/haowjy/meridian-base"
-version = ">=0.32.0, <0.33.0"
+version = ">=0.33.0, <0.34.0"
 skills = [
     "explore-and-engage",
     "grill",

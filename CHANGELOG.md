@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Requires meridian-base 0.33 (adds `/swarm`).
+
 ## [0.10.1] - 2026-12-21
 
 - Untracked generated `.agy/` directory and added it to `.gitignore`.
