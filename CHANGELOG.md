@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Requires meridian-base 0.32 (removes `kb-maintainer`; `kb-lead` now handles tree restructuring).
+- Removed `python-tool-writer` (and dropped it from `prompt-dev`'s `subagents`).
+- `prompt-dev`: default model moved to `neon` ahead of `opus` (with `.agy` added to package `targets`), and cut body lines already covered by preloaded `/prompt-principles` and `prompt-tester`'s description.
+
 ## [0.9.11] - 2026-12-20
 
 - Requires meridian-base 0.31 (adds `/first-principles`).

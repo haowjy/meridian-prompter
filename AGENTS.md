@@ -24,3 +24,8 @@ principles is in `skills/prompt-principles/resources/research.md`.
   - the reviewer flags dated patterns, but not alignment reviews where work narrows,
     required independent review, or comparing real alternatives (`/architecture`,
     `design-lead`).
+- **`prompt-dev` defaulting to `neon` (`agents/prompt-dev.md`).** On the next
+  `prompt-dev` runs: `neon` pushes back on weak structure, deletes rather than
+  adds, and keeps `/llm-writing` voice in what it drafts, while `prompt-reviewer`
+  still lands cross-family on `opus`. Watch for literal over-structuring or
+  flatter prose compared with `opus`.
