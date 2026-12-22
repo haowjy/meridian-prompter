@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-22
+
 - Removed `web-prompt-researcher`. `prompt-dev` sends model-behavior questions to meridian-base's `web-researcher`, whose `/research-web` skill now covers them. If your own config or agents name `web-prompt-researcher`, change it to `web-researcher`.
 - Requires meridian-base 0.34. A project that installs only this package also needs `meridian mars add haowjy/meridian-base` for the agents `prompt-dev` spawns. Update Meridian to 0.43 too: 0.41 and 0.42 run their own shorter `web-researcher` instead.
 - `resources/research.md`: corrected the AgentIF figures. The old row compared the wrong columns.
