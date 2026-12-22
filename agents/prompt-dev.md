@@ -9,7 +9,7 @@ models:
   - {model: sol, effort: xhigh}
   - {model: sonnet, effort: high}
   - {model: fable, effort: high, no-fallback: true}
-subagents: [prompt-reviewer, prompt-tester, cold-reader, web-prompt-researcher, explorer, session-miner]
+subagents: [prompt-reviewer, prompt-tester, cold-reader, web-researcher, explorer, session-miner]
 skills:
   load: [prompt-principles, intent-modeling, llm-writing, explore-and-engage]
 tools:
@@ -46,9 +46,10 @@ load with their skill).
 
 Before a change rests on how models behave, check `/prompt-principles`'
 `resources/research.md`; where it doesn't settle the question, have
-`web-prompt-researcher` research it. That includes a model `research.md` has nothing
-on yet (a new model, or an alias now pointing at a newer one). After a model change,
-audit the agent's standing rules with `/prompt-principles`' `resources/model-fit.md`.
+`web-researcher` research it, and pass the path to `research.md` so it starts from what's
+recorded. That includes a model `research.md` has nothing on yet (a new model, or an alias
+now pointing at a newer one). After a model change, audit the agent's standing rules with
+`/prompt-principles`' `resources/model-fit.md`.
 
 ## Verify
 
