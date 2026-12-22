@@ -9,7 +9,7 @@
 | Persona prompts help some tasks (alignment, style) and hurt others (reasoning accuracy) | PRISM study (arxiv:2603.18507) |
 | Multi-agent orchestrator outperforms single on breadth-first queries in one study | Anthropic multi-agent research (90.2% improvement) |
 | Self-reflection without external tools fails | CRITIC framework (arxiv:2305.11738) |
-| Conditional constraints are met 15 to 21 points less often than plain ones (Claude 4 Sonnet: 83.6% vs 62.2%) | AgentIF (NeurIPS 2025) |
+| Conditional constraints are met less often than plain ones (Claude 4 Sonnet: 44.3% vs 59.1%; GPT-5: 33.7% vs 61.6%). The two sets hold different constraints, so this is not one rule worded two ways | AgentIF (NeurIPS 2025, Table 2) |
 | Adding requirements doesn't reliably help: they compete; underspecified prompts regress about twice as often across model or prompt changes | Yang et al. 2025, "What Prompts Don't Say" (arxiv:2505.13360) |
 | Following several instructions at once collapses past five or six simultaneous constraints (preprint) | Vasileva 2026, "LLMs Can Follow Instructions, But Not Many at Once" (arxiv:2608.12426) |
 | Curated skills add 16 points on average (1–3 focused skills help most; 4+ and exhaustive skills degrade performance), 16 of 84 tasks got worse, and self-generated skills gave no average benefit | Li et al. 2026, SkillsBench (arxiv:2602.12670v1; later versions report different numbers) |
