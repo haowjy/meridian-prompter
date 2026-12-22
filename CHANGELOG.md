@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Requires `meridian-base >=0.35.0, <0.36.0` and `requires-mars = ">=0.51.0"`, and selects `webfetch` and `websearch` from `meridian-base` so `web-researcher`'s `skills.available` resolves cleanly.
+
 ## [0.11.0] - 2026-12-22
 
 - Removed `web-prompt-researcher`. `prompt-dev` sends model-behavior questions to meridian-base's `web-researcher`, whose `/research-web` skill now covers them. If your own config or agents name `web-prompt-researcher`, change it to `web-researcher`.
