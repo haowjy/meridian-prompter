@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- `/prompt-principles`: cut four lines that answered objections nobody on the page raised.
+
 ## [0.11.2] - 2026-12-23
 
 - `/prompt-principles`: state a method as the default, tied to a point in the work, instead of behind "when asked" or "optional".

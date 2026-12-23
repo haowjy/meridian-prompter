@@ -1,8 +1,7 @@
 # Evaluating Prompt Changes
 
 Use `/prompt-principles`' Verify Proportionally guidance to choose whether
-an experiment is warranted and obtain approval. This resource describes
-how to gather evidence; it does not require a run for every edit.
+an experiment is warranted and obtain approval.
 
 ## Observe Normal Work
 
@@ -17,7 +16,7 @@ on that task, not that the prompt caused it or will generalize.
 
 Choose the smallest set of cases that can answer the approved question.
 Include a near-miss or another task when it distinguishes plausible failure
-modes; a wording change or new description does not trigger a fixed matrix.
+modes.
 Keep candidate runs, reruns, additional cases, and judge launches within
 the approved scope. Obtain approval for a scope extension before proceeding.
 

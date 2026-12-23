@@ -18,8 +18,7 @@ Design for the handoff on both sides. Descriptions name the inputs an agent need
 
 Choose prompt-change checks with `/prompt-principles`' Verify Proportionally
 guidance. An author check can establish consistency; observable results from
-tests, builds, or real tasks establish what the system does. External
-evidence does not always require another agent or a dedicated run.
+tests, builds, or real tasks establish what the system does.
 
 When independent review is warranted, give it a session apart from the
 writer's: a worker judging its own output carries the assumptions that

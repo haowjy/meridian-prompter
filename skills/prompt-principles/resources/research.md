@@ -61,8 +61,7 @@ what postdates them.
 - **Vendor guides, per model.** Anthropic's model-specific pages, linked from
   platform.claude.com's "Claude prompting best practices"; the claude.dev blog
   (Playbooks); Anthropic's `claude-api` skill on GitHub (`shared/models.md`,
-  `model-migration.md`, `prompt-audit.md` — check whether it covers the newest release,
-  as it still targeted 5.5 when 5.6 launched); OpenAI's model guide and Codex docs
+  `model-migration.md`, `prompt-audit.md` — check whether it covers the newest release); OpenAI's model guide and Codex docs
   (developers.openai.com: `codex/guides/agents-md`, `codex/learn/best-practices`);
   DeepSeek's thinking-mode docs. Google and xAI had no measured prompting guide as of
   Dec 2026.
