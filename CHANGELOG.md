@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- `/prompt-principles`: state a method as the default, tied to a point in the work, instead of behind "when asked" or "optional".
+
 ## [0.11.1] - 2026-12-22
 
 - Requires `meridian-base >=0.35.0, <0.36.0` and `requires-mars = ">=0.51.0"`, and selects `webfetch` and `websearch` from `meridian-base` so `web-researcher`'s `skills.available` resolves cleanly.
