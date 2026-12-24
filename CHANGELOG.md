@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- `/prompt-principles`: the warning against "likely, not merely possible" covers code reviewers; prompt reviewers keep that bar.
+
 ## [0.11.3] - 2026-12-23
 
 - `/prompt-principles`: cut four lines that answered objections nobody on the page raised.

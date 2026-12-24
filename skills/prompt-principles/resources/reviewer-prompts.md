@@ -12,7 +12,9 @@ theoretical nits, or vague abstractions that miss real bugs.
   ("If the code is good, say so, and earn that by looking"), and give
   low-value caveats a one-line parking spot ("Considered, not worth a line")
   so they don't inflate into findings.
-- **Don't add escape clauses that demote real defects.** Phrases like "and
-  the fix is worth its complexity" or "likely, not merely possible" can
-  demote real data-loss or auth bugs whose fix happens to be non-trivial.
-  Let the project's rules and stakes exclude unneeded guards instead.
+- **Don't add escape clauses that demote real defects.** In a code reviewer's
+  prompt, phrases like "and the fix is worth its complexity" or "likely, not
+  merely possible" can demote real data-loss or auth bugs whose fix happens to
+  be non-trivial. Let the project's rules and stakes exclude unneeded guards
+  instead. A prompt reviewer does need that bar: a line added for a rare case
+  costs every run.
