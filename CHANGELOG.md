@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.11.6] - 2026-12-25
+
 - `/prompt-review`: removed the obsolete pre-Mars-0.51 `UNINVOCABLE_AVAILABLE` check from `scripts/lint_prompts.py` and updated `resources/mechanics.md` for Mars 0.51+ `model-invocable: false` + `skills.available` semantics.
 - `prompt-dev`: added `correct`, `grill`, `knowledge-layers`, and `qi-layer` to `available` (and imported `correct`, `knowledge-layers`, `qi-layer` from `meridian-base`).
 - `/prompt-principles`: recorded 2026 empirical studies on `AGENTS.md` / `CLAUDE.md` structure, compliance bimodality, smells, and wording in `resources/research.md`, and added an anti-rot rule against snapshotting volatile external tool/harness internals into skills.
