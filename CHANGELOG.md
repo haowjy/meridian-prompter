@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.11.5] - 2026-12-25
+
 - `prompt-reviewer`: default is now `neon`, then `opus`, `astra`, `sol`. Drop `cross-family: lab`; it runs on its default model whatever model spawned it.
 
 ## [0.11.4] - 2026-12-24
