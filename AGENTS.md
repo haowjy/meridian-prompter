@@ -5,6 +5,12 @@ skills with the user, `prompt-reviewer` and `prompt-tester` check them, and
 `/prompt-principles` carries the principles they share. The evidence behind those
 principles is in `skills/prompt-principles/resources/research.md`.
 
+## Models
+
+Model names (`opus`, `neon`) and their descriptions come from [meridian-base-models](https://github.com/haowjy/meridian-base-models),
+through meridian-base. Add a model or change its description there (`../meridian-base-models/AGENTS.md`), never in a
+`[models]` table here.
+
 ## Watching
 
 - **Reusable skills and reviewer prompts (`/prompt-principles`, `/prompt-review`,
