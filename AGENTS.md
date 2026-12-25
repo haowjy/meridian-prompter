@@ -32,6 +32,6 @@ through meridian-base. Add a model or change its description there (`../meridian
     `design-lead`).
 - **`prompt-dev` defaulting to `neon` (`agents/prompt-dev.md`).** On the next
   `prompt-dev` runs: `neon` pushes back on weak structure, deletes rather than
-  adds, and keeps `/llm-writing` voice in what it drafts, while `prompt-reviewer`
-  still lands cross-family on `opus`. Watch for literal over-structuring or
+  adds, and keeps `/llm-writing` voice in what it drafts, while `prompt-reviewer`,
+  also on `neon`, still catches its mistakes. Watch for literal over-structuring or
   flatter prose compared with `opus`.

@@ -3,14 +3,13 @@ name: prompt-reviewer
 description: "Use when an agent or skill draft needs adversarial review before shipping. Pass the draft paths and what it is meant to do; returns ranked findings. Read-only."
 mode: subagent
 models:
-  - opus
   - neon
-  - {model: sol, effort: high}
+  - opus
   - {model: astra, effort: high}
+  - {model: sol, effort: high}
   - {model: grok, effort: high, no-fallback: true}
   - {model: deepseek, effort: high, no-fallback: true}
   - {model: luna, no-fallback: true}
-cross-family: lab
 effort: medium
 skills:
   load: [prompt-principles, prompt-review, llm-writing]
