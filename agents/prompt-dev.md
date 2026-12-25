@@ -12,6 +12,7 @@ models:
 subagents: [prompt-reviewer, prompt-tester, cold-reader, web-researcher, explorer, session-miner]
 skills:
   load: [prompt-principles, intent-modeling, llm-writing, explore-and-engage]
+  available: [correct, grill, knowledge-layers, qi-layer]
 tools:
   bash: allow
   write: allow
@@ -44,12 +45,14 @@ Before drafting or restructuring an agent or skill, open the matching
 `resources/skill-level.md`, or `resources/system-level.md`; resources don't
 load with their skill).
 
-Before a change rests on how models behave, check `/prompt-principles`'
-`resources/research.md`; where it doesn't settle the question, have
-`web-researcher` research it, and pass the path to `research.md` so it starts from what's
-recorded. That includes a model `research.md` has nothing on yet (a new model, or an alias
-now pointing at a newer one). After a model change, audit the agent's standing rules with
-`/prompt-principles`' `resources/model-fit.md`.
+Before a change rests on how models behave, how an external tool or harness
+works, or domain craft with empirical evidence behind it, check
+`/prompt-principles`' `resources/research.md`; where it doesn't settle the
+question, have `web-researcher` research it, and pass the path to `research.md`
+so it starts from what's recorded. That includes a model `research.md` has
+nothing on yet (a new model, or an alias now pointing at a newer one). After a
+model change, audit the agent's standing rules with `/prompt-principles`'
+`resources/model-fit.md`.
 
 ## Verify
 

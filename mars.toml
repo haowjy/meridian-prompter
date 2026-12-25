@@ -2,6 +2,7 @@
 name = "meridian-prompter"
 version = "0.11.5"
 description = "Workflow for creating and improving LLM agents and skills from first principles — research-backed design principles, writers, reviewers, and testers."
+repository = "https://github.com/haowjy/meridian-prompter"
 requires-mars = ">=0.51.0"
 requires-meridian = ">=0.30.0"
 schema = 1
@@ -16,10 +17,13 @@ agents = [
     "web-researcher",
 ]
 skills = [
+    "correct",
     "explore-and-engage",
     "grill",
     "intent-modeling",
+    "knowledge-layers",
     "llm-writing",
+    "qi-layer",
     "research-web",
     "webfetch",
     "websearch",

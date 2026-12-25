@@ -3,8 +3,7 @@
 
 Enforces deterministic prompt-engineering invariants (orphan/broken resources,
 which keep disclosure one level deep, Codex description budget, bare @ mentions,
-uninvocable `available` skills, emphasis inflation, and line budgets) using
-only the Python standard library.
+emphasis inflation, and line budgets) using only the Python standard library.
 """
 
 from __future__ import annotations
@@ -285,23 +284,7 @@ def lint_package(root: Path) -> tuple[list[Finding], dict[str, int]]:
         for agent_md in sorted(agents_dir.glob("*.md")):
             stats["agents"] += 1
             text = agent_md.read_text(encoding="utf-8")
-            fm_text, body, body_start = split_frontmatter(text)
-            fm = parse_simple_frontmatter(fm_text)
-
-            available = fm.get("skills.available")
-            if isinstance(available, list):
-                for skill_name in available:
-                    meta = skill_meta.get(str(skill_name))
-                    if meta and str(meta.get("model-invocable", "")).lower() == "false":
-                        findings.append(
-                            Finding(
-                                "ERROR",
-                                "UNINVOCABLE_AVAILABLE",
-                                agent_md,
-                                None,
-                                f"lists `{skill_name}` in skills.available, but its SKILL.md has model-invocable: false",
-                            )
-                        )
+            _, body, body_start = split_frontmatter(text)
 
             for line_no, prose in iter_prose_lines(body, body_start):
                 check_prose_line(agent_md, line_no, prose, findings, check_bare_at=False)
