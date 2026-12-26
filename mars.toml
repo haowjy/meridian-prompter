@@ -1,6 +1,6 @@
 [package]
 name = "meridian-prompter"
-version = "0.11.7"
+version = "0.11.8"
 description = "Workflow for creating and improving LLM agents and skills from first principles — research-backed design principles, writers, reviewers, and testers."
 repository = "https://github.com/haowjy/meridian-prompter"
 requires-mars = ">=0.51.0"
