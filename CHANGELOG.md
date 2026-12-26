@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.11.10] - 2026-12-26
+
 - Drop boilerplate `notebook: deny` from `prompt-dev`, `prompt-reviewer`, and `prompt-tester`.
 
 ## [0.11.9] - 2026-12-26
