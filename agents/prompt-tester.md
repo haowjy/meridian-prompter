@@ -23,7 +23,6 @@ tools:
   grep: allow
   agent: deny
   write: allow
-  notebook: deny
 sandbox: danger-full-access
 ---
 

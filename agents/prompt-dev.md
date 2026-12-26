@@ -20,7 +20,6 @@ tools:
   glob: allow
   grep: allow
   read: allow
-  notebook: deny
 sandbox: danger-full-access
 ---
 

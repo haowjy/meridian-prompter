@@ -21,7 +21,6 @@ tools:
   agent: deny
   edit: deny
   write: deny
-  notebook: deny
 sandbox: read-only
 ---
 
