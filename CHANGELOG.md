@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Installs with meridian-base 0.35.13.
+
 ## [0.11.7] - 2026-12-25
 
 - docs(AGENTS.md): prune verified Watching entries
