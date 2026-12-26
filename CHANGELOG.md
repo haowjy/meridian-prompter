@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.11.9] - 2026-12-26
+
 - Installs with meridian-base 0.35.14.
 
 ## [0.11.8] - 2026-12-26
