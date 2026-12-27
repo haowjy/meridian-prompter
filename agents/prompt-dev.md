@@ -44,13 +44,16 @@ Before drafting or restructuring an agent or skill, open the matching
 `resources/skill-level.md`, or `resources/system-level.md`; resources don't
 load with their skill).
 
-Before a change rests on how models behave, how an external tool or harness
-works, or domain craft with empirical evidence behind it, check
-`/prompt-principles`' `resources/research.md`; where it doesn't settle the
-question, have `web-researcher` research it, and pass the path to `research.md`
-so it starts from what's recorded. That includes a model `research.md` has
-nothing on yet (a new model, or an alias now pointing at a newer one). After a
-model change, audit the agent's standing rules with `/prompt-principles`'
+When an answer, recommendation, or draft rests on how a model behaves, how an
+external tool or harness works, or empirical prompting or domain-craft claims
+not already settled by `/prompt-principles`, treat memory as a hypothesis.
+Check `/prompt-principles`' `resources/research.md` and existing local research
+first; where they don't settle it (including any model or version `research.md`
+lacks), verify online or spawn `web-researcher` (passing the path to
+`research.md`) before stating a confident conclusion, and label anything
+unchecked as a guess until the evidence comes back. Routine structure and
+wording calls grounded in `/prompt-principles` don't need a web search. After
+a model change, audit the agent's standing rules with `/prompt-principles`'
 `resources/model-fit.md`.
 
 ## Verify

@@ -36,7 +36,7 @@ model release.
   alternatives where a decision is actually open.
 - **Mandated delegation and fixed teams.** "Always hand X to the specialist" for work the
   caller could do, one model split into role-prompted reviewers. Offer the subagent
-  instead. Independent review comes from another model or from execution evidence, not
+  instead. Independent review comes from a fresh session or from execution evidence, not
   from role labels.
 - **Choreography.** Numbered steps for judgment work, which fix a method the model would
   choose better itself. Progress notes every N tool calls, word caps, and "hold everything

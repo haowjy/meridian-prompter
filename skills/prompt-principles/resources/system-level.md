@@ -22,10 +22,12 @@ tests, builds, or real tasks establish what the system does.
 
 When independent review is warranted, give it a session apart from the
 writer's: a worker judging its own output carries the assumptions that
-produced the mistake. A reviewer on another model family adds a second set
-of blind spots, but a fresh session on the worker's model is independent
-review too. A reviewer on the target family can read as the running agent
-would.
+produced the mistake, and a fresh session removes that self-review bias.
+Pick the reviewer's model for its strengths on what is being reviewed rather
+than rotating families blindly—a weaker second family can hurt code review,
+while pairing two strong models with different precision/recall tradeoffs pays off only
+when a second pass is already warranted. On a prompt review, a reviewer on
+the target family can read as the running agent would.
 
 ## Loop Control Belongs Outside the Prompt
 
@@ -48,4 +50,4 @@ Choose models for the kind of thinking each agent needs, not just for price or s
 - **Ambiguity handling** (primary agents, leads, design exploration, user-facing roles): models that push back, ask questions, and iterate, for tasks where the right answer emerges through dialogue.
 - **Judgment and review** (adversarial review, architectural decisions, tradeoff analysis): models with evaluation depth.
 
-Put default models in agent definitions and model choice in the skills that guide staffing, not in bodies. When work needs more depth, change the model rather than the agent: an agent picked for its model brings its whole procedure along.
+Put default models and when to pick each on the agent definition or staffing skill, not in bodies. When work needs more depth, change the model rather than the agent: an agent picked for its model brings its whole procedure along.
