@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.11.11] - 2026-12-27
+
 - `prompt-dev`: broaden research-first discipline from file edits to all empirical claims, answers, and recommendations (check `research.md`, local research, and online sources before stating confident conclusions; label unchecked claims as guesses; routine `/prompt-principles` structure/wording calls need no web search).
 - `/prompt-principles` & `/prompt-review`: add colocation and hop-count checks—keep facts a decision needs at the decision point rather than behind an optional second hop, and flag split or 2-hop critical info in prompt reviews.
 - `/prompt-principles`: update `resources/system-level.md` and `resources/model-fit.md` to ground independent review in fresh sessions and pick reviewer models by strengths rather than rotating families blindly, and record Dec 2026 evidence on 1-hop vs 2-hop routing disclosure, fresh-session vs cross-family review, aggressive review framing, Gemini 4 Neon, and GPT-6.3 Astra in `resources/research.md`.
