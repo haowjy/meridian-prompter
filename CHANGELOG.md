@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.12.1] - 2026-12-28
+
 - `/prompt-principles` (`resources/agent-level.md`, `resources/skill-level.md`): standardize putting agent methods into `model-invocable: false` skills (`<agent>-skill` or a shared domain skill) so agents stay thin wrappers and anyone not using subagents can load the method directly, with an optional user-facing `/<agent>` launcher skill kept separate from the worker-method skill name.
 
 ## [0.12.0] - 2026-12-28
