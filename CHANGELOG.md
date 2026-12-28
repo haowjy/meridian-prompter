@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Added `agent-sim` (`agents/agent-sim.md`, `skills/agent-sim`, `skills/agent-sim-skill`) for blind first-read Turn-1 prompt simulations using the two-skill launcher/method split (`prompt-dev` can spawn `agent-sim`, and humans can invoke `/agent-sim`).
+- `/prompt-review`: read the combined loaded bundle first, prioritize deletion/restructuring over patching guardrails, add easy-way-out & promise-vs-delivery checks, add a 2-task semantic-jump walkthrough, and tighten findings to `blocking` and `important` tiers.
+- `/prompt-principles` & `resources/research.md`: add an explicit currency/decay banner to `research.md`, record Dec 2026 primary-source findings on `"why"` rationales, blanket override clauses, inline exceptions, scope vs. style bans, and stale-doc precedence; reconcile cross-file contradictions in `prompt-dev`, `prompt-principles`, and `resources/skill-level.md`.
+
 ## [0.11.14] - 2026-12-28
 
 ## [0.11.13] - 2026-12-28

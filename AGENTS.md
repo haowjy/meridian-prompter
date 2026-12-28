@@ -1,7 +1,7 @@
 # meridian-prompter
 
 Agents and skills for writing and improving LLM prompts: `prompt-dev` drafts agents and
-skills with the user, `prompt-reviewer` and `prompt-tester` check them, and
+skills with the user, `prompt-reviewer`, `agent-sim`, and `prompt-tester` check them, and
 `/prompt-principles` carries the principles they share. The evidence behind those
 principles is in `skills/prompt-principles/resources/research.md`.
 
@@ -13,6 +13,8 @@ through meridian-base. Add a model or change its description there (`../meridian
 
 ## Watching
 
+- **Delete-first review, semantic-jump walkthroughs, and `agent-sim` (`skills/prompt-review`, `agents/agent-sim.md`, `skills/agent-sim`, `skills/agent-sim-skill`).** On the next `prompt-reviewer` and `agent-sim` runs: `prompt-reviewer` reads the combined loaded prompt, flags patch accretion / blanket override clauses / easy ways out / weak pointer wording, and uses the blocking/important verdict scale cleanly; `agent-sim` opens the Turn-1 bundle on Codex as well as Claude, opens listed openable resources only at the jump point, labels blindness accurately, and surfaces Turn-1 jump misses and cross-file deadlocks without proposing rewrites.
+- **Research currency & guardrail calibration (`skills/prompt-principles`, `resources/research.md`, `agents/prompt-dev.md`).** On the next `prompt-dev` runs: older-generation rows in `research.md` are treated as priors to re-check rather than settled truth, and hard constraints vs. soft defaults use inline exceptions rather than blanket flexibility clauses.
 - **Hop-count and colocation checks (`/prompt-principles`, `/prompt-review`):** On the next `prompt-dev` and `prompt-reviewer` runs: flags important decision-time facts hidden behind optional 2nd-hop lookups or split across files, without bloating always-loaded bodies with variants or reference material.
 - **Research-first verification on claims and recommendations (`agents/prompt-dev.md`):** On the next `prompt-dev` runs when asked about model behavior, tool/harness mechanics, or empirical prompting/domain-craft claims: checks `resources/research.md`, local research, and live web/benchmarks before stating confident conclusions (even in discussion, not only before file edits), labels anything unchecked as a guess, and skips web searches on routine `/prompt-principles` structure/wording calls.
 - **Anti-rot rule & wider pre-draft research (`/prompt-principles`, `agents/prompt-dev.md`).** On the next `prompt-dev` runs: avoids snapshotting volatile external tool/harness paths or config keys into skills (keeps durable mechanisms and tells agents to check current docs), and researches external tool mechanics or empirical domain craft before drafting rather than relying on memory.

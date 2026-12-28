@@ -12,8 +12,8 @@ Move something into a skill when multiple agents need the same knowledge or meth
 
 Each way a skill reaches an agent spends a different budget:
 
-- **Always loaded** costs context on every turn of every run. Reserve it for what the agent needs every run, and keep an agent's always-loaded pool small: past 3–4 skills, attention splits and completion drops.
-- **Self-loaded on demand** costs one description line on every turn, and that line's wording decides whether the agent ever loads it. Put the load trigger at the start of the `description` in the concrete tasks and artifacts the agent will be handling ("Load before writing or revising any chapter, article, doc, or README: ..."), rather than scattering `"Load /X"` reminders across calling skills.
+- **Always loaded** costs context on every turn of every run. Reserve it for what the agent needs every run, and keep the pool small: in one benchmark 1–3 focused skills helped most (`resources/research.md`), so each further one must be needed on every run.
+- **Self-loaded on demand** costs one description line on every turn, and that line's wording decides whether the agent ever loads it. Put the load trigger at the start of the `description` in the concrete tasks and artifacts the agent will be handling ("Load before writing or revising any chapter, article, doc, or README: ..."), plus one inline pointer at the decision step where a calling skill needs it; cut repeated reminders.
 - **Attached by a caller** costs nothing until a caller that knows the work needs it attaches it.
 - **Invoked only by a human** costs no context and spends the human's memory instead: they have to know it exists.
 
