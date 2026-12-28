@@ -4,9 +4,34 @@
 
 Write the method, criteria, and vocabulary for the work the skill covers, as instructions that hold in any agent that loads it. Leave the agent's job and delegation to the agent's body: a skill that assumes its caller ("the orchestrator", "your lead") or restates a role breaks in every other agent that loads it. A skill can define what its method produces, such as a review's findings and verdict; the agent's body owns its overall report.
 
-## Extract for Reuse or Portability, Not for Tidiness
+## Put Agent Method in Skills
 
-Move something into a skill when multiple agents need the same knowledge or method, or when the package ships to skills-only targets (such as Codex plugins or Claude.ai `.skill` zips) where agent bodies don't travel. Otherwise, if only one agent needs it, keep it in the body; one place to maintain.
+Put an agent's method, procedure, and domain knowledge in skills
+(`model-invocable: false`) rather than burying them in the agent body. That
+keeps the agent a thin wrapper over its skills and lets someone who prefers not
+to use subagents — or runs on a skills-only host (Codex plugins, Claude.ai
+`.skill` zips) — load the method directly in any session.
+
+## Name Launchers Apart from Worker Methods
+
+Never give a worker-method skill the same name as a subagent users invoke with
+`/<name>`: typing `/<name>` inside a lead session would dump the worker prompt
+inline into the lead's context instead of spawning the subagent.
+
+- **Subagent (`agents/<name>.md`):** model, permissions, sandbox,
+  `standing-context`, and `skills.load: [<name>-skill, ...]` (or an existing
+  shared domain skill such as `/story-review` or `/prompt-review`, rather than
+  duplicating it).
+- **Worker method (`skills/<name>-skill/SKILL.md`):** `model-invocable: false`;
+  holds the execution method loaded by the subagent or invoked directly in a
+  session that isn't using subagents.
+- **Optional user launcher (`skills/<name>/SKILL.md`):** `model-invocable: false`,
+  `metadata.type: mode-shift`; tells the current session how to prepare the
+  isolated brief/context and spin up the `<name>` subagent (or hand a clean
+  bundle to a fresh chat with `/<name>-skill` without subagents). Add this only
+  for subagents users invoke via `/<name>`, since harnesses that ignore
+  `model-invocable: false` (`agy`, `opencode`) still include every skill's
+  description in the model's list.
 
 ## Choose How It Loads
 
