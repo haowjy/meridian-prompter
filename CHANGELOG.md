@@ -4,6 +4,18 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Added
+
+- `prompt-reviewer` and `/prompt-review` open every cited session turn to verify the evidence supports the change and check that before-and-after examples mark which parts are real runs. ([#6](https://github.com/haowjy/meridian-prompter/pull/6))
+
+### Changed
+
+- `prompt-dev` passes the sessions that led to a change into reviewer briefs, runs package PR and leak checks before pushing, and labels which parts of before-and-after examples are real runs. ([#6](https://github.com/haowjy/meridian-prompter/pull/6))
+
+### Fixed
+
+- `/prompt-review` mechanics no longer treats release-built `plugin/` staleness on PR branches as something to commit. ([#6](https://github.com/haowjy/meridian-prompter/pull/6))
+
 ## [0.12.4] - 2026-12-28
 
 ## [0.12.3] - 2026-12-28
