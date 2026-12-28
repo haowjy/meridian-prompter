@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.11.12] - 2026-12-28
+
 ## [0.11.11] - 2026-12-27
 
 - `prompt-dev`: broaden research-first discipline from file edits to all empirical claims, answers, and recommendations (check `research.md`, local research, and online sources before stating confident conclusions; label unchecked claims as guesses; routine `/prompt-principles` structure/wording calls need no web search).
