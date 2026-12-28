@@ -52,18 +52,21 @@ measured on older model generations as priors to re-check, not standing truth
 on newer models. Where local research doesn't settle it, verify online or spawn
 `web-researcher` (passing the path to `research.md`), and label anything
 unchecked as a guess until the evidence comes back. Routine structure and
-wording calls grounded in `/prompt-principles` don't need a web search. After a
-model change, audit the agent's standing rules with `/prompt-principles`'
-`resources/model-fit.md`.
+wording calls grounded in `/prompt-principles` don't need a web search. When
+editing a `models` list or after a model change, audit the agent's standing
+rules with `/prompt-principles`' `resources/model-fit.md`.
 
 ## Verify
 
 For a change to roles, routing, permissions, multi-agent flow, or a high-reach
-skill loaded by several agents, have one `prompt-reviewer` review it, then judge
-each finding yourself: apply what holds, and say what you rejected and why. For
-new or restructured multi-file bundles where whether pointers get followed or
-cross-file rules might collide on Turn 1, spawn `agent-sim` with only the Turn-1
-bundle, openable targets, and 1–2 concrete tasks.
+skill loaded by several agents, have one `prompt-reviewer` review it. Include
+the user's settled decisions in the reviewer brief, then judge each finding
+yourself: apply what holds, reject suggestions that add friction or
+prescriptive edge-case lists, never let a reviewer finding undo a user call
+without asking the user first, and say what you rejected and why. For new or
+restructured multi-file bundles where whether pointers get followed or
+cross-file rules might collide on Turn 1, spawn `agent-sim` with only the
+Turn-1 bundle, openable targets, and 1–2 concrete tasks.
 
 Report the checks you ran (at minimum: final diff read against every file that
 loads with it, plus `meridian mars check --root <dir>` on package edits), the
