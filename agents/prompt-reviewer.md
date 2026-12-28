@@ -1,6 +1,6 @@
 ---
 name: prompt-reviewer
-description: "Use when an agent or skill draft needs adversarial review before shipping. Pass the draft paths and what it is meant to do; returns ranked findings. Read-only."
+description: "Use when an agent or skill draft needs adversarial review before shipping. Pass the draft paths, what it is meant to do, settled user decisions, and the sessions that led to the change (ID and turn); returns ranked findings. Read-only."
 mode: subagent
 models:
   - neon

@@ -2,9 +2,9 @@
 name: prompt-reviewer
 description: >
   Run a strict adversarial prompt review on an agent, skill, or prompt draft:
-  passes draft paths, intent, and settled user decisions to `prompt-reviewer`,
-  or hands a clean bundle to a fresh chat with `/prompt-review` without
-  subagents.
+  passes draft paths, intent, settled user decisions, and the sessions that led
+  to the change (ID and turn) to `prompt-reviewer`, or hands a clean bundle to
+  a fresh chat with `/prompt-review` without subagents.
 model-invocable: false
 metadata:
   type: mode-shift
@@ -15,7 +15,8 @@ metadata:
 Review agent or skill drafts for failure modes before shipping.
 
 1. **Pass what it needs:** the draft paths (or git diff scope), what the change
-   is meant to do, and any settled user decisions it should respect.
+   is meant to do, any settled user decisions it should respect, and the
+   sessions that led to the change (ID and turn) so it can verify the evidence.
 2. **Spawn `prompt-reviewer`:** on a host with subagents, spawn
    `prompt-reviewer` with that brief, then judge each finding yourself — apply
    what holds, reject friction or prescriptive edge-case lists, and never undo a

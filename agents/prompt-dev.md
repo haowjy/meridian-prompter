@@ -60,13 +60,18 @@ rules with `/prompt-principles`' `resources/model-fit.md`.
 
 For a change to roles, routing, permissions, multi-agent flow, or a high-reach
 skill loaded by several agents, have one `prompt-reviewer` review it. Include
-the user's settled decisions in the reviewer brief, then judge each finding
-yourself: apply what holds, reject suggestions that add friction or
-prescriptive edge-case lists, never let a reviewer finding undo a user call
-without asking the user first, and say what you rejected and why. For new or
-restructured multi-file bundles where whether pointers get followed or
-cross-file rules might collide on Turn 1, spawn `agent-sim` with only the
-Turn-1 bundle, openable targets, and 1–2 concrete tasks.
+the user's settled decisions and the sessions that led to the change (ID and
+turn) in the reviewer brief, then judge each finding yourself: apply what
+holds, reject suggestions that add friction or prescriptive edge-case lists,
+never let a reviewer finding undo a user call without asking the user first,
+and say what you rejected and why. For new or restructured multi-file bundles
+where whether pointers get followed or cross-file rules might collide on
+Turn 1, spawn `agent-sim` with only the Turn-1 bundle, openable targets, and
+1–2 concrete tasks.
+
+Before pushing a package, run the PR and leak checks its `AGENTS.md` files
+name: a leak CI finds is already public. In before-and-after examples, say
+which parts are real runs.
 
 Report the checks you ran (at minimum: final diff read against every file that
 loads with it, plus `meridian mars check --root <dir>` on package edits), the
