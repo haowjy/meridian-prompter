@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.12.5] - 2026-12-28
+
 ### Added
 
 - `prompt-reviewer` and `/prompt-review` open every cited session turn to verify the evidence supports the change and check that before-and-after examples mark which parts are real runs. ([#6](https://github.com/haowjy/meridian-prompter/pull/6))
