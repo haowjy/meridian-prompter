@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.12.4] - 2026-12-28
+
 ## [0.12.3] - 2026-12-28
 
 - Add optional user-facing launcher skill `/prompt-reviewer` (`model-invocable: false`, `mode-shift`) for slash-command dispatch.
