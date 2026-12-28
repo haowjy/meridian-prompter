@@ -2,7 +2,7 @@
 
 ## Keep the Agent a Thin Wrapper Over Skills
 
-An agent is a model, its permissions, and the skills it loads. Its body holds only what those can't carry: the job, its boundaries, its way of engaging, and what it returns. Put method, procedure, and domain knowledge in skills when multiple agents share them, or when the package ships to skills-only plugin targets (Codex and OpenCode) where agent bodies don't travel. Otherwise, keep single-agent method in the body so there is one place to maintain.
+An agent is a model, its permissions, and the skills it loads. Its body holds only what those can't carry: the job, its boundaries, its way of engaging, and what it returns. Put method, procedure, and domain knowledge in skills when multiple agents share them, or when the package ships to skills-only targets (such as Codex plugins or Claude.ai `.skill` zips) where agent bodies don't travel. Otherwise, keep single-agent method in the body so there is one place to maintain.
 
 A body that keeps growing is the sign that method wants its own skill.
 

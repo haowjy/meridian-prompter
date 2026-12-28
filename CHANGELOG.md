@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- `prompt-dev`, `/prompt-principles`, and `/prompt-review`: point directly to `meridian skills prompt-authoring__meridian` and the live docs listed by `meridian -h` / `meridian mars -h` for Meridian/Mars frontmatter, plugins, and harness compilation; encode putting self-loaded skill triggers at the start of `description` in concrete task/artifact words (`resources/skill-level.md`); fix stale OpenCode skills-only claims (`agent-level.md`, `skill-level.md`), retired `type: principle` -> `metadata.type: principle` (`prompt-review/SKILL.md`), `--root <package-root>` in `resources/mechanics.md`, and `.agy` exclusion in `scripts/lint_prompts.py`.
+
 ## [0.11.12] - 2026-12-28
 
 ## [0.11.11] - 2026-12-27

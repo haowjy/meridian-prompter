@@ -22,6 +22,7 @@ EXCLUDED_DIRS = {
     ".cursor",
     ".opencode",
     ".pi",
+    ".agy",
     ".agents",
     "plugin",
     "node_modules",

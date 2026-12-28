@@ -8,7 +8,7 @@ metadata:
 
 # Prompt Principles
 
-Use `/llm-writing` alongside this skill. For Meridian package formats, frontmatter, and runtime mechanics, open `meridian skills prompt-authoring__meridian` directly (and its `resources/agents.md`, `resources/skills.md`, or `resources/models.md`).
+Use `/llm-writing` alongside this skill. For Meridian and Mars package formats, frontmatter, plugin compilation, and harness mechanics, open `meridian skills prompt-authoring__meridian` directly (and its `resources/agents.md`, `resources/skills.md`, or `resources/models.md`); where it doesn't settle the question, read the matching page listed by `meridian -h` or `meridian mars -h`.
 
 Assume a strong model that already codes, reviews, plans, interviews, and tests well, and follows what it reads literally. Most of the work is deleting what it doesn't need and stating the rest unambiguously.
 
