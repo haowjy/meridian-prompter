@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+- Add optional user-facing launcher skill `/prompt-reviewer` (`model-invocable: false`, `mode-shift`) for slash-command dispatch.
+
 ## [0.12.2] - 2026-12-28
 
 - `prompt-dev`, `/prompt-review`, `resources/mechanics.md`: require passing the user's settled decisions into `prompt-reviewer` briefs and pushing back on findings that undo user calls or add friction/over-prescription; trigger `resources/model-fit.md` when editing a `models` list; note offline read-only sandbox behavior for `mars check` in `mechanics.md`.
