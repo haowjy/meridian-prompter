@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.12.6] - 2026-12-29
+
 ### Changed
 
 - `/prompt-principles`, `/prompt-review`, and `prompt-dev` now cover Mars 0.56.14 skill cascades, `user-invocable: false` visibility, and the two-mode naming convention (`mode: primary` leads vs. `mode: subagent` launchers over hidden worker skills). ([#7](https://github.com/haowjy/meridian-prompter/pull/7))
