@@ -4,6 +4,11 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- `/prompt-principles`, `/prompt-review`, and `prompt-dev` now cover Mars 0.56.14 skill cascades, `user-invocable: false` visibility, and the two-mode naming convention (`mode: primary` leads vs. `mode: subagent` launchers over hidden worker skills). ([#7](https://github.com/haowjy/meridian-prompter/pull/7))
+- `meridian-prompter` hides its internal and worker skills (`prompt-principles`, `prompt-review`, `agent-sim-skill`) from `/` menus, cascades companions onto `prompt-reviewer`, and updates `/agent-sim` and `/prompt-reviewer` launchers to load their worker skills directly in fresh skills-only chats. ([#7](https://github.com/haowjy/meridian-prompter/pull/7))
+
 ## [0.12.5] - 2026-12-28
 
 ### Added
