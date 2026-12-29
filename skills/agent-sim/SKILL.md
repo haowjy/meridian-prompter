@@ -3,8 +3,11 @@ name: agent-sim
 description: >
   Run a blind first-read simulation of an agent or skill bundle on concrete
   tasks: prepares a blind Turn-1 bundle and spawns `agent-sim`, or runs
-  `/agent-sim-skill` in a clean chat where subagents aren't available.
+  `/agent-sim-skill` in a fresh chat where subagents aren't available.
 model-invocable: false
+skills:
+  available: [agent-sim-skill]
+subagents: [agent-sim]
 metadata:
   type: mode-shift
 ---
@@ -33,5 +36,8 @@ intent coloring the read.
    - **Where `agent-sim` can be spawned:** spawn `agent-sim` with only those
      two lists and the tasks. Treat its findings as hypotheses and judge each
      yourself; causes and edits belong to you or `prompt-reviewer`, not the sim.
-   - **Without subagents (skills-only hosts):** hand the user the clean bundle
-     and tasks to paste into a fresh chat with `/agent-sim-skill`.
+   - **Without subagents (skills-only hosts):** if this chat already has only
+     the clean Turn-1 bundle and tasks (no author intent or prior work context),
+     load `/agent-sim-skill` directly and run the simulation here. Otherwise
+     hand the user the clean bundle and tasks to paste into a fresh chat with
+     `/agent-sim`.

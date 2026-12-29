@@ -5,11 +5,7 @@
 An agent is a model, its permissions, and the skills it loads. Put its method,
 procedure, and domain knowledge into skills (`model-invocable: false`) so anyone
 who prefers not to use subagents — or works on a skills-only host — can still
-load the method directly in their own session. Keep the agent body thin: just
-load its skill(s) plus the few lines that belong strictly to the agent shell
-(boundaries, delegation, or agent-only output contract). See `skill-level.md`
-(§ Name Launchers Apart from Worker Methods) for naming `<agent>-skill` and
-optional `/<agent>` launchers.
+load the method directly in their own session. Keep the agent body thin: load its primary skill(s) — letting skill cascades supply companion skills and subagents — plus the few lines that belong strictly to the agent shell (boundaries, delegation, or agent-only output contract). See `skill-level.md` (§ Match Skill Naming to Agent Mode and § Cascade Companions and Hide Internal Skills) for primary vs. subagent naming, cascades, and leak checks.
 
 ## Split by Cognitive Mode
 

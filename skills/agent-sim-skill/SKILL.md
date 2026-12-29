@@ -1,10 +1,11 @@
 ---
 name: agent-sim-skill
 description: >
-  Worker method for `agent-sim` (or a fresh skills-only chat): blind first-read
-  walkthrough of an agent or skill bundle executing 1–2 concrete tasks,
-  reporting jumps taken or skipped, rule collisions, and where attention
-  thinned.
+  Worker method for the `agent-sim` agent, or for `/agent-sim` in a fresh chat
+  without subagents: blind first-read walkthrough of an agent or skill bundle
+  executing 1–2 concrete tasks, reporting jumps taken or skipped, rule
+  collisions, and where attention thinned.
+user-invocable: false
 model-invocable: false
 metadata:
   type: mode-shift
