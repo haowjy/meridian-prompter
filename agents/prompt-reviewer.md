@@ -12,7 +12,7 @@ models:
   - {model: luna, no-fallback: true}
 effort: medium
 skills:
-  load: [prompt-principles, prompt-review, llm-writing]
+  load: [prompt-review]
 tools:
   bash: allow
   read: allow

@@ -12,26 +12,25 @@ keeps the agent a thin wrapper over its skills and lets someone who prefers not
 to use subagents — or runs on a skills-only host (Codex plugins, Claude.ai
 `.skill` zips) — load the method directly in any session.
 
-## Name Launchers Apart from Worker Methods
+## Match Skill Naming to Agent Mode
 
-Never give a worker-method skill the same name as a subagent users invoke with
-`/<name>`: typing `/<name>` inside a lead session would dump the worker prompt
-inline into the lead's context instead of spawning the subagent.
+Split how a skill pairs with an agent by whether the agent is a primary lead or a subagent worker:
 
-- **Subagent (`agents/<name>.md`):** model, permissions, sandbox,
-  `standing-context`, and `skills.load: [<name>-skill, ...]` (or an existing
-  shared domain skill such as `/story-review` or `/prompt-review`, rather than
-  duplicating it).
-- **Worker method (`skills/<name>-skill/SKILL.md`):** `model-invocable: false`;
-  holds the execution method loaded by the subagent or invoked directly in a
-  session that isn't using subagents.
-- **Optional user launcher (`skills/<name>/SKILL.md`):** `model-invocable: false`,
-  `metadata.type: mode-shift`; tells the current session how to prepare the
-  isolated brief/context and spin up the `<name>` subagent (or hand a clean
-  bundle to a fresh chat with `/<name>-skill` without subagents). Add this only
-  for subagents users invoke via `/<name>`, since harnesses that ignore
-  `model-invocable: false` (`agy`, `opencode`) still include every skill's
-  description in the model's list.
+- **Primary leads (`mode: primary`):** when a primary lead has a user-invocable skill, `/<name>` IS the method skill itself, with no `<name>-skill` twin. Typing `/<name>` runs in the current chat (never spawning a `<name>` subagent) and pulls in its companions via `skills:` and `subagents:` cascades; `agents/<name>.md` is a thin wrapper that loads `/<name>`.
+- **Subagent workers (`mode: subagent`):** never give a worker-method skill the same name as a subagent users invoke with `/<name>`, because typing `/<name>` inside a lead session would dump the worker prompt inline into the lead's context instead of spawning the subagent.
+  - **Subagent (`agents/<name>.md`):** model, permissions, sandbox, `standing-context`, and `skills.load: [<name>-skill]` (or an existing shared domain skill such as `/story-review` or `/prompt-review`, rather than duplicating it), letting cascades supply companions.
+  - **Worker method (`skills/<name>-skill/SKILL.md`):** `user-invocable: false` and `model-invocable: false`; holds the execution method loaded by the subagent or by the launcher on skills-only hosts. Because a user-invocable launcher listing `<name>-skill` in `skills.available` keeps it model-loadable in native harnesses (such as Claude Code), narrow its description opening (`"Worker method for the <name> agent, or for /<name> where subagents aren't available: ..."`) rather than `"or any session..."`, which invites leads to run the work inline instead of spawning.
+  - **Optional user launcher (`skills/<name>/SKILL.md`):** user-invocable (default), `model-invocable: false`, `metadata.type: mode-shift`, `skills: { available: [<name>-skill] }`, and `subagents: [<name>]`. Tells a host with subagents how to prepare the isolated brief and spawn `<name>`. Add a launcher only for subagents users invoke via `/<name>`, since harnesses that ignore `model-invocable: false` still include every skill's description in the model's list.
+  - **Skills-only fallback in launchers:** without subagents, tell the model to load `/<name>-skill` directly — never ask the user to type a hidden `/<name>-skill` command. For blind or clean-context workers (`cold-reader`, `reader-sim`, `character-sim`, `agent-sim`), split the step: if the chat already carries only the clean inputs, load `/<name>-skill` inline; otherwise hand the clean inputs to the user for a fresh chat with `/<name>`.
+
+## Cascade Companions and Hide Internal Skills
+
+Declare companion `skills: { load, available }` and `subagents: [...]` on the skill that needs them, so agent profiles stay thin and companion dependencies travel with the skill. In a chat started by hand only `load` carries over, so name each `available` skill and subagent in the body where it is used.
+
+- **Know what expands at Turn 1:** `skills.load` expands transitively and merges every transitively loaded skill's `available:` and `subagents:` onto the loading agent. `skills.available` stays lazy until activated.
+- **Name subagents on the skill that uses them — after checking who loads it:** `subagents:` lets every agent that loads the skill spawn, even one with `tools.agent: deny`. Before adding it, check which agents load the skill here and in dependent packages. Where one must stay unable to spawn, set `subagents: []` in its config or `capabilities.spawn: false` on that agent, or keep the key off the skill.
+- **Guard against `load`/`available` leaks:** keep lead-only or blind-breaking skills out of `load` and `available` on skills loaded by narrow or blind workers.
+- **Hide internal and worker skills with `user-invocable: false`:** keep `/` menus limited to real user entry points and verbs (some harnesses ignore it; see Mars's skill compilation page). Hidden skills stay model-loadable wherever an agent or invocable skill reaches them via `skills:`; never leave a skill with both `model-invocable: false` and `user-invocable: false` and no inbound references.
 
 ## Choose How It Loads
 

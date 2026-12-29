@@ -1,7 +1,10 @@
 ---
 name: prompt-principles
 description: "Load when writing or reviewing anything an agent reads: agent prompts, skills, AGENTS.md. The principles that make it steer behavior reliably."
+user-invocable: false
 model-invocable: true
+skills:
+  available: [llm-writing]
 metadata:
   type: principle
 ---
@@ -33,7 +36,7 @@ Assume a strong model that already codes, reviews, plans, interviews, and tests 
 ## Deeper Resources
 
 - Writing an agent (role, boundary, description, cognitive mode): `resources/agent-level.md`.
-- Writing a skill (its reader, extraction, loading, resources): `resources/skill-level.md`.
+- Writing a skill (its reader, primary vs. subagent naming, cascades, visibility, resources): `resources/skill-level.md`.
 - Writing leads or multi-agent flow (handoffs, verification, loop control, model staffing): `resources/system-level.md`.
 - Writing cross-repo or plugin skills that must yield to a repo's `AGENTS.md`: `resources/reusable-skills.md`.
 - Writing code, design, or prompt reviewer prompts: `resources/reviewer-prompts.md`.
