@@ -13,6 +13,8 @@ through meridian-base. Add a model or change its description there (`../meridian
 
 ## Watching
 
+- **Delete-first failure fixes (`agents/prompt-dev.md`, `skills/prompt-principles/SKILL.md`, `skills/prompt-review/SKILL.md`, 30 Dec 2026).** On the next run that diagnoses a real failure: `prompt-dev` names the line that invited it, or says there was none, and adds nothing after a deletion that fixes the cause; `prompt-reviewer` proposes no carve-outs. Watch for sound lines blamed and deleted, and for abstract reasons replacing concrete boundaries.
+
 - **Skill cascades and two-mode naming (`skill-level.md`, `/prompt-review`, 29 Dec 2026).** On the next runs: `prompt-reviewer` checks agents resolved from the branch, not an old sync; it treats `subagents:` on a skill as a grant to confirm rather than an automatic defect; `/agent-sim` and `/prompt-reviewer` work in a fresh chat without subagents. Watch for it flagging primary leads that have no skill of their own, or library skills used only by other packages.
 
 - **Evidence verification and PR-branch mechanics (`skills/prompt-review`, `resources/mechanics.md`):** On the next `prompt-reviewer` run for a prompt PR: opens every cited session and reports each as supports, doesn't support, or couldn't open (rather than accepting a summary), checks that before-and-after examples label which parts are real runs, and does not ask PR authors to commit `plugin/` when the release rebuilds it.

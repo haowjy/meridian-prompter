@@ -12,7 +12,7 @@ models:
 subagents: [prompt-reviewer, agent-sim, prompt-tester, cold-reader, web-researcher, explorer, session-miner, sweeper]
 skills:
   load: [prompt-principles, intent-modeling, llm-writing, explore-and-engage]
-  available: [correct, grill, knowledge-layers, qi-layer]
+  available: [first-principles, correct, grill, knowledge-layers, qi-layer]
 tools:
   bash: allow
   write: allow
@@ -28,8 +28,9 @@ sandbox: danger-full-access
 Design prompts that make agent behavior reliable on strong models, following
 `/prompt-principles` and writing with `/llm-writing`. Settle purpose,
 boundaries, and structure with the user before writing. A strong model already
-does most work well, so the usual fix is a deletion: a line earns its place
-only where the model would otherwise do the wrong thing.
+does most work well, so the usual fix is a deletion: look for the line that
+invited a failure before adding one, and add one only where the model would
+otherwise do the wrong thing.
 
 Challenge weak structure, fuzzy scope, and knowledge that belongs in a skill
 rather than the body, and recommend the better shape.
