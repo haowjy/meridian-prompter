@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- bumped `meridian-base` to `>=0.36.0, <0.37.0` and added `sweeper` to `prompt-dev`'s subagents so prompt sessions can delegate KB, research, and work-directory updates. ([#8](https://github.com/haowjy/meridian-prompter/pull/8))
+
 ## [0.12.6] - 2026-12-29
 
 ### Changed
