@@ -9,7 +9,7 @@ models:
   - {model: sol, effort: xhigh}
   - {model: sonnet, effort: high}
   - {model: fable, effort: high, no-fallback: true}
-subagents: [prompt-reviewer, agent-sim, prompt-tester, cold-reader, web-researcher, explorer, session-miner]
+subagents: [prompt-reviewer, agent-sim, prompt-tester, cold-reader, web-researcher, explorer, session-miner, sweeper]
 skills:
   load: [prompt-principles, intent-modeling, llm-writing, explore-and-engage]
   available: [correct, grill, knowledge-layers, qi-layer]
