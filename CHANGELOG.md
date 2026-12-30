@@ -4,6 +4,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- `prompt-dev` now checks for an existing line that invited a failure before adding a rule (and can load `/first-principles`), `/prompt-principles` adds delete-and-stop and first-principles altitude guidance, and `/prompt-review` holds its own proposed fixes to the same delete-first test. ([#10](https://github.com/haowjy/meridian-prompter/pull/10))
+
 ## [0.13.0] - 2026-12-30
 
 ### Changed
