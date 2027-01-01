@@ -52,7 +52,7 @@ Pick the cheapest path that still reaches the agent when the work needs it. Meri
 Keep three kinds of guidance in separate skills so changing one never corrupts the others:
 
 - **Principles (`metadata.type: principle`):** first-principles truth about what makes the work good — durable across models, workflows, and humans. Keep model-era workarounds, style-ban checklists, and adherence scaffolds out of `principle` skills.
-- **Methods (`metadata.type: method`):** working procedures and scaffolds for how an agent does the work — including ad-hoc techniques used to push current models to hit the principles (drafting loops, comment/scratchpad workflows, model-specific anti-tell lists). Isolating them makes them easy to A/B test, swap, or delete as models improve without touching timeless principles.
+- **Methods (`metadata.type: method`):** working procedures and scaffolds for how an agent does the work — including ad-hoc techniques used to push current models to hit the principles (drafting loops, comment/scratchpad workflows, model-specific anti-tell lists). Methods may echo or point to the principles they serve, while staying isolated so they can be A/B tested, swapped, or deleted as models improve without touching timeless principles.
 - **References (`metadata.type: reference`):** passive lookup knowledge — domain craft vocabulary, lenses, formats, and tool manuals consulted when relevant rather than executed as a procedure.
 
 Keep tool operation (mechanism) separate from guidance about how to use the tool well: a tool reference can support many methods, and a method survives a tool change. Put deterministic steps in scripts, say whether the agent runs or reads them, and let scripts handle ordinary errors so noise stays out of context.
