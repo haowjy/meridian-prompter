@@ -8,7 +8,7 @@ description: >
 user-invocable: false
 model-invocable: false
 metadata:
-  type: mode-shift
+  type: method
 ---
 
 # Agent Simulation Method

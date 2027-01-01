@@ -9,7 +9,7 @@ model-invocable: false
 skills:
   load: [prompt-principles, llm-writing]
 metadata:
-  type: reference
+  type: method
 ---
 
 # Prompt Review

@@ -220,7 +220,14 @@ def lint_package(root: Path) -> tuple[list[Finding], dict[str, int]]:
             referenced: set[str] = set()
             for named, ref in find_resource_refs(body):
                 other = named if named and named != skill_dir.name else None
-                if other and ref in package_resources.get(other, set()):
+                same_target = (
+                    other is not None
+                    and ref in disk_resources
+                    and ref in package_resources.get(other, set())
+                    and (resources_dir / ref).resolve()
+                    == (skills_dir / other / "resources" / ref).resolve()
+                )
+                if other and ref in package_resources.get(other, set()) and not same_target:
                     continue
                 if ref in disk_resources:
                     referenced.add(ref)
