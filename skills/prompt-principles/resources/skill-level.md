@@ -45,7 +45,7 @@ Pick the cheapest path that still reaches the agent when the work needs it. Meri
 
 ## Disclose Progressively
 
-`/prompt-principles` covers what goes in the body and what goes behind a pointer. Inside a skill, a resource loads only when the agent opens it, so the body names each resource with when to open it; a resource nothing names is rarely read. Split resources by the cases that use them: if two files always load together, merge them; if one file mixes cases, agents load irrelevant context to reach the paragraph they need.
+`/prompt-principles` covers what goes in the body and what goes behind a pointer. Inside a skill, a resource loads only when the agent opens it, so the body names each resource with when to open it; a resource nothing names is rarely read. Split resources by the cases that use them: if two files always load together, merge them; if one file mixes cases, agents load irrelevant context to reach the paragraph they need. When another skill in the same package needs one of those resources directly, link it with a relative symlink inside the package (`resources/<file>.md` → `../../<owner>/resources/<file>.md`) instead of forcing a two-hop load through the owning skill's menu — Mars dereferences package symlinks into copies on sync and plugin build while git keeps one source of truth.
 
 ## Separate Principles, Methods, and References
 
