@@ -1,7 +1,7 @@
 # meridian-prompter
 
 Agents and skills for writing and improving LLM prompts: `prompt-dev` drafts agents and
-skills with the user, `prompt-reviewer`, `agent-sim`, and `prompt-tester` check them, and
+skills with the user (via `/prompt-dev`), `prompt-reviewer` and `agent-sim` check them, and
 `/prompt-principles` carries the principles they share. The evidence behind those
 principles is in `skills/prompt-principles/resources/research.md`.
 
@@ -13,7 +13,7 @@ through meridian-base. Add a model or change its description there (`../meridian
 
 ## Watching
 
-- **System-level mechanics checks, symlinked-resource linting, and `method` typing (`skills/prompt-review/`, `skills/agent-sim-skill/`, `skills/prompt-principles/resources/skill-level.md`):** On the next `prompt-reviewer` runs: catches out-of-role skills on narrow/blind workers, granted reviewers omitted from a review step, missing `mode:` on spawned/blind workers, and missing skills-only guards on subagent loops without false-flagging advisory `subagents:` grants on leads or explicit `mode: primary` spawned workers such as `sweeper`.
+- **Thin `prompt-dev` wrapper (`/prompt-dev`), `prompt-tester` removal, mechanics checks, and `method` typing (`agents/prompt-dev.md`, `skills/prompt-dev/`, `skills/prompt-review/`, `skills/agent-sim-skill/`, `skills/prompt-principles/resources/skill-level.md`):** On the next runs: `prompt-dev` resolves its full `load`/`available`/`subagents` cascade from `/prompt-dev`, `/prompt-dev` works directly in any chat, and `prompt-reviewer` catches out-of-role skills on narrow/blind workers, granted reviewers omitted from a spawn step, missing `mode:` on spawned/blind workers, and missing skills-only guards on subagent loops without false-flagging advisory `subagents:` grants on leads or explicit `mode: primary` spawned workers such as `sweeper`.
 - **Separate principles, methods, and references (`skills/prompt-principles/SKILL.md`, `resources/skill-level.md`):** On the next `prompt-dev` and `prompt-reviewer` runs: timeless first-principles stay in `metadata.type: principle`, active working procedures and ad-hoc LLM scaffolds in `metadata.type: method`, and passive lookup knowledge (craft vocabulary, formats, tool manuals) in `metadata.type: reference`. Watch for `prompt-reviewer` over-splitting stable skills or mislabeling durable craft references as methods.
 - **Delete-first failure fixes (`agents/prompt-dev.md`, `skills/prompt-principles/SKILL.md`, `skills/prompt-review/SKILL.md`, 30 Dec 2026).** On the next run that diagnoses a real failure: `prompt-dev` names the line that invited it, or says there was none, and adds nothing after a deletion that fixes the cause; `prompt-reviewer` proposes no carve-outs. Watch for sound lines blamed and deleted, and for abstract reasons replacing concrete boundaries.
 
