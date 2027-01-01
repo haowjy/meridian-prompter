@@ -4,6 +4,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.13.2] - 2027-01-01
+
 ### Added
 
 - guidance in `/prompt-principles` (`resources/skill-level.md`) distinguishing `metadata.type: principle`, `metadata.type: method`, and `metadata.type: reference` skills, and recommending relative package symlinks for shared same-package 1-hop resources. ([#11](https://github.com/haowjy/meridian-prompter/pull/11))
