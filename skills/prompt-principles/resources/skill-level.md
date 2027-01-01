@@ -47,6 +47,12 @@ Pick the cheapest path that still reaches the agent when the work needs it. Meri
 
 `/prompt-principles` covers what goes in the body and what goes behind a pointer. Inside a skill, a resource loads only when the agent opens it, so the body names each resource with when to open it; a resource nothing names is rarely read. Split resources by the cases that use them: if two files always load together, merge them; if one file mixes cases, agents load irrelevant context to reach the paragraph they need.
 
-## Separate Mechanism from Method
+## Separate Principles, Methods, and References
 
-Keep tool operation separate from guidance about how to use the tool well. Mechanism is reusable across tasks; method depends on what the worker is trying to accomplish. When they are separate, a tool skill can support many methodologies and a methodology skill can survive a tool change. Put a deterministic step in a script, and say whether the agent runs it or reads it. A script that handles ordinary errors itself keeps them out of the agent's context.
+Keep three kinds of guidance in separate skills so changing one never corrupts the others:
+
+- **Principles (`metadata.type: principle`):** first-principles truth about what makes the work good — durable across models, workflows, and humans. Keep model-era workarounds, style-ban checklists, and adherence scaffolds out of `principle` skills.
+- **Methods (`metadata.type: method`):** working procedures and scaffolds for how an agent does the work — including ad-hoc techniques used to push current models to hit the principles (drafting loops, comment/scratchpad workflows, model-specific anti-tell lists). Isolating them makes them easy to A/B test, swap, or delete as models improve without touching timeless principles.
+- **References (`metadata.type: reference`):** passive lookup knowledge — domain craft vocabulary, lenses, formats, and tool manuals consulted when relevant rather than executed as a procedure.
+
+Keep tool operation (mechanism) separate from guidance about how to use the tool well: a tool reference can support many methods, and a method survives a tool change. Put deterministic steps in scripts, say whether the agent runs or reads them, and let scripts handle ordinary errors so noise stays out of context.
